@@ -1,0 +1,364 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f5f5f5;
+    color: #333;
+}
+
+.logo-wrapper {
+    display: flex;
+    align-items: center;
+    gap: 10px; 
+}
+
+.logo-image-container {
+    width: 90px;  
+    height: 80px;
+    border: 5px solid #7a8600; 
+    border-radius: 50%;       
+    overflow: hidden;          
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.logo-image {
+    width: 100%;
+    height: 100%;
+    object-fit: cover; /* evita distorção */
+}
+
+.brand-name {
+    color: #fff;
+    font-size: 24px;
+    margin: 0;
+}
+
+
+/* HEADER */
+
+.header {
+    background-color: #ffffff;
+    padding: 20px 0;
+    width: 100%;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.header-content {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    max-width: 1400px;
+    margin: 0 auto;
+    padding: 0 30px;
+}
+
+.logo-section {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.logo {
+    width: 50px;
+    height: 50px;
+    background-color: #000;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.bentley-icon {
+    color: white;
+    font-size: 24px;
+    font-weight: bold;
+}
+
+.brand-name {
+    font-size: 28px;
+    color: #000;
+    font-weight: bold;
+}
+
+.nav-menu {
+    display: flex;
+    gap: 12px;
+}
+
+.nav-btn {
+    background-color: #7a8600;
+    color: white;
+    padding: 10px 18px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    font-weight: bold;
+    font-size: 14px;
+    transition: background-color 0.3s ease;
+}
+
+.nav-btn:hover {
+    background-color: #6a7600;
+}
+
+/* CONTAINER */
+
+.container {
+    max-width: 1400px;
+    margin: 0 auto;
+    padding: 40px 30px;
+}
+
+/* GRID */
+
+.cards-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 30px;
+    width: 100%;
+}
+
+/* CARD */
+
+.card {
+    background-color: #000;        /* fundo preto no card todo */
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
+    transition: all 0.3s ease;
+    display: flex;
+    flex-direction: row;
+    height: 240px;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.5);
+}
+
+/* imagem em retângulo preto */
+
+.card-image-container {
+    width: 50%;
+    height: 100%;
+    background-color: #000;
+    display: flex;
+
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+    padding: 15px;
+}
+
+.card-image {
+    width: 100%;
+    height: 100%;
+    
+    object-fit: contain;
+    display: block;
+}
+
+
+
+.card-info {
+    width: 50%;
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    background-color: #000;        
+    color: #fff;
+}
+
+.card-price {
+    font-size: 30px;
+    color: #fff;
+    padding-top: 3px; 
+    font-weight: bold;
+}
+
+
+.price-value {
+    color: #f8ba00;
+    font-weight: bold;
+    font-size: 18px;
+}
+
+.card-description {
+    font-size: 20px;
+    color: #fff;
+    line-height: 1.6;
+    margin: 0;
+}
+
+.card-description strong {
+    color: #f8ba00;
+    font-weight: bold;
+}
+
+.btn-proposal {
+    background-color: #f8ba00;
+    color: #000;
+    border: none;
+    padding: 10px 16px;
+    border-radius: 6px;
+    font-weight: bold;
+    cursor: pointer;
+    font-size: 14px;
+    transition: all 0.3s ease;
+    width: 100%;
+}
+
+.btn-proposal:hover {
+    background-color: #e0a500;
+    transform: scale(1.02);
+}
+
+.btn-proposal:active {
+    transform: scale(0.98);
+}
+
+/* RESPONSIVO */
+
+@media screen and (max-width: 1024px) {
+    .header-content {
+        flex-wrap: wrap;
+        gap: 20px;
+    }
+
+    .nav-menu {
+        width: 100%;
+        justify-content: center;
+        gap: 10px;
+    }
+
+    .container {
+        padding: 30px 20px;
+    }
+
+    .cards-grid {
+        grid-template-columns: 1fr;
+        gap: 25px;
+    }
+
+    .card {
+        height: 250px;
+    }
+}
+
+@media screen and (max-width: 768px) {
+    .header {
+        padding: 15px 0;
+    }
+
+    .header-content {
+        flex-direction: column;
+        gap: 15px;
+        padding: 0 20px;
+    }
+
+    .brand-name {
+        font-size: 22px;
+    }
+
+    .nav-menu {
+        width: 100%;
+        justify-content: center;
+        gap: 8px;
+    }
+
+    .nav-btn {
+        padding: 8px 14px;
+        font-size: 12px;
+    }
+
+    .container {
+        padding: 25px 15px;
+    }
+
+    .cards-grid {
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+
+    .card {
+        flex-direction: column;
+        height: auto;
+    }
+
+    .card-image-container {
+        width: 100%;
+        height: 220px;
+        padding: 10px;
+    }
+
+    .card-info {
+        width: 100%;
+        padding: 15px;
+    }
+}
+
+@media screen and (max-width: 480px) {
+    .header {
+        padding: 12px 0;
+    }
+
+    .header-content {
+        flex-direction: column;
+        gap: 12px;
+        padding: 0 15px;
+    }
+
+    .logo {
+        width: 40px;
+        height: 40px;
+    }
+
+    .bentley-icon {
+        font-size: 20px;
+    }
+
+    .brand-name {
+        font-size: 20px;
+    }
+
+    .nav-menu {
+        width: 100%;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 8px;
+    }
+
+    .nav-btn {
+        padding: 6px 12px;
+        font-size: 11px;
+        flex: 1;
+        min-width: 80px;
+    }
+
+    .container {
+        padding: 15px 10px;
+    }
+
+    .cards-grid {
+        grid-template-columns: 1fr;
+        gap: 15px;
+    }
+
+    .card-image-container {
+        width: 100%;
+        height: 180px;
+        padding: 8px;
+    }
+
+    .card-info {
+        width: 100%;
+        padding: 12px;
+    }
+}
